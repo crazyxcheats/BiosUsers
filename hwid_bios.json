@@ -54,5 +54,17 @@
         }
         
     ]
+             "allowed_hwids": [
+        {
+            "username": "sixso7",
+            "displayUsername": "sixso7 Bios",
+            "hwid": "S-1-5-21-3375146505-3278009175-2234694359-1001",
+            "expiryDate": "2028-01-01"
+        }
+        
+    ]
+
+
+    
 
 }
